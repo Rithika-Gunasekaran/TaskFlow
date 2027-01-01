@@ -1,4 +1,4 @@
-
+```css
 /* GLOBAL */
 * {
   margin: 0;
@@ -14,7 +14,8 @@ body {
 
 button,
 input,
-select {
+select,
+textarea {
   font-family: inherit;
 }
 
@@ -119,25 +120,46 @@ button:disabled {
 }
 
 input,
-select {
+select,
+textarea {
   padding: 13px;
   border: 1px solid #cbd5e1;
   border-radius: 7px;
   outline: none;
   font-size: 14px;
-  background: white;
+  background: #ffffff;
+  color: #1e293b;
   max-width: 100%;
 }
 
 input:focus,
-select:focus {
+select:focus,
+textarea:focus {
   border-color: #2563eb;
 }
 
+textarea {
+  font-family: inherit;
+  color: #1e293b !important;
+  background-color: #ffffff !important;
+  resize: vertical;
+}
+
+textarea::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+
 .task-form input,
-.task-form select {
+.task-form select,
+.task-form textarea {
   flex: 1;
   min-width: 150px;
+}
+
+.task-form textarea {
+  width: 100%;
+  min-height: 90px;
 }
 
 /* TASK SECTION */
@@ -446,6 +468,7 @@ select:focus {
 
   .task-form input,
   .task-form select,
+  .task-form textarea,
   .task-form button {
     width: 100%;
     min-width: 0;
@@ -498,3 +521,4 @@ select:focus {
     font-size: 13px;
   }
 }
+```
