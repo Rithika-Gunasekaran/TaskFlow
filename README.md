@@ -16,6 +16,10 @@ A full-stack task management application built using the MERN stack as part of m
 - Responsive user interface
 - Backend validation and data sanitization
 
+## Application Preview
+
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
 ## Technologies Used
 
 **Frontend**
